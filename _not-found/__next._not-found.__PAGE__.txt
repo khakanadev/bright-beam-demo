@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:"/bright-beam-demo/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+13:I[27201,["$2"],"IconMark"]
+:HL["/bright-beam-demo/_next/static/chunks/1d-5mq2xefjnc.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"grid min-h-svh content-center justify-items-start gap-8 px-gutter py-block","children":[["$","h1",null,{"className":"wide text-title","children":"Такой страницы нет"}],["$","a",null,{"href":"/bright-beam-demo/","className":"bg-beam font-bold text-ink transition-colors hover:bg-white px-5 py-4 whitespace-nowrap outline-beam!","children":"На главную"}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/bright-beam-demo/_next/static/chunks/1d-5mq2xefjnc.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"antialiased","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"grid min-h-svh content-center justify-items-start gap-8 px-gutter py-block","children":[["$","h1",null,{"className":"wide text-title","children":"Такой страницы нет"}],["$","a",null,{"href":"/bright-beam-demo/","className":"bg-beam font-bold text-ink transition-colors hover:bg-white px-5 py-4 whitespace-nowrap outline-beam!","children":"На главную"}]]}],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BRIGHT BEAM | Такой страницы нет"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}],["$","meta","2",{"property":"og:title","content":"BRIGHT BEAM | Такой страницы нет"}],["$","meta","3",{"property":"og:image","content":"https://khakanadev.github.io/bright-beam-demo/opengraph-image.jpg?opengraph-image.1dfzim_bki7gf.jpg"}],["$","meta","4",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","5",{"property":"og:image:width","content":"1200"}],["$","meta","6",{"property":"og:image:height","content":"630"}],["$","meta","7",{"property":"og:image:alt","content":"Bright Beam, студия автосвета, оклейки и детейлинга в Люберцах"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"BRIGHT BEAM | Такой страницы нет"}],["$","meta","10",{"name":"twitter:image","content":"https://khakanadev.github.io/bright-beam-demo/opengraph-image.jpg?opengraph-image.1dfzim_bki7gf.jpg"}],["$","meta","11",{"name":"twitter:image:alt","content":"Bright Beam, студия автосвета, оклейки и детейлинга в Люберцах"}],["$","meta","12",{"name":"twitter:image:type","content":"image/jpeg"}],["$","meta","13",{"name":"twitter:image:width","content":"1200"}],["$","meta","14",{"name":"twitter:image:height","content":"630"}],["$","link","15",{"rel":"icon","href":"/bright-beam-demo/favicon.ico?favicon.3eamjwjxbsu1w.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","16",{"rel":"icon","href":"/bright-beam-demo/icon.svg?icon.2q98yz60yy_tj.svg","sizes":"any","type":"image/svg+xml"}],["$","link","17",{"rel":"apple-touch-icon","href":"/bright-beam-demo/apple-icon.png?apple-icon.1fst5poac4-xr.png","sizes":"180x180","type":"image/png"}],["$","$L13","18",{}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$6"}},"u":"$@15","b":"o-wLGA9JnIUkclYsHEHZe"}
+d:null
+6:300
+15:true
+6:C
+8:"$undefined"
+5:"$undefined"
+14:"$undefined"
+e:"$undefined"
